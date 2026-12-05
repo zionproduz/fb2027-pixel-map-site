@@ -1,0 +1,8 @@
+<!-- @dsCard group="Peças" height=560 subtitle="As quatro variações de key visual do manual" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0}.g{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:var(--branco)}</style></head><body><div id="root"></div>
+<script>
+var F=window.FestivalDoBrasil,h=React.createElement;
+var tex='../../assets/Texturas/grit01.png';
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'g'},['azul-amarelo','azul','amarelo','roxo'].map(function(v){return h(F.KeyVisual,{key:v,variante:v,largura:476,textura:tex,intensidadeTextura:.25});})));
+</script></body></html>

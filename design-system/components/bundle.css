@@ -1,0 +1,53 @@
+/* Festival do Brasil — estilos dos componentes. Cores e fontes vêm de tokens.css. */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400&display=swap');
+.ff-palco { position: relative; overflow: hidden; }
+.ff-palco-in { position: absolute; left: 0; top: 0; transform-origin: 0 0; overflow: hidden; }
+.ff-logo { display: block; overflow: visible; }
+.ff-logo-lockup { position: relative; display: inline-block; }
+.ff-logo-losango { position: absolute; display: block; line-height: 0; }
+.ff-forma { display: inline-block; overflow: visible; }
+.ff-ornamento { display: inline-block; flex: none; }
+.ff-faixa { display: flex; align-items: center; gap: 18px; white-space: nowrap; overflow: hidden; padding: 6px 12px; }
+.ff-faixa-txt { font-family: var(--font-relaxe); font-size: 18px; letter-spacing: .08em; flex: none; }
+.ff-data { font-family: var(--font-chunk); letter-spacing: .32em; line-height: 1.18; text-transform: uppercase; }
+.ff-data-empilhada { display: inline-flex; flex-direction: column; }
+.ff-data-linha { display: inline-flex; align-items: center; white-space: nowrap; }
+.ff-texto { display: inline-block; text-transform: none; white-space: nowrap; }
+.ff-texto-burn, .ff-texto-chunk, .ff-texto-relaxe { text-transform: uppercase; }
+.ff-padrao { display: block; }
+.ff-textura { position: absolute; inset: 0; background-size: cover; background-position: center; mix-blend-mode: multiply; pointer-events: none; }
+.ff-capa-txt { font-family: 'Barlow', var(--font-burn), sans-serif; font-weight: 400; font-size: 70px; }
+.ff-kv-padrao { position: absolute; right: 0; top: 0; width: 540px; height: 84px; overflow: hidden; }
+.ff-kv-faixa { position: absolute; left: 0; right: 0; bottom: 20px; }
+.ff-cartaz-moldura { position: absolute; inset: 0; }
+.ff-cartaz-miolo { position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 64px 48px 56px; text-align: center; }
+.ff-cartaz-frase { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.ff-rotulo { font-family: var(--font-burn); font-weight: 800; font-size: 32px; letter-spacing: .55em; text-transform: uppercase; }
+.ff-rotulo-leve { font-weight: 300; }
+.ff-faixadata { display: flex; align-items: center; justify-content: space-between; padding: 0 28px; font-family: var(--font-chunk); text-transform: uppercase; }
+.ff-cred { position: absolute; inset: 0; border-radius: 34px; overflow: hidden; background: var(--marinho); }
+.ff-cred-furo { position: absolute; left: 50%; top: 34px; width: 128px; height: 24px; margin-left: -64px; border-radius: 12px; background: var(--branco); }
+.ff-cred-foto { position: absolute; left: 30px; top: 452px; width: 200px; height: 250px; background: var(--branco); display: flex; align-items: center; justify-content: center; overflow: hidden; font: 300 16px/1 var(--font-burn); letter-spacing: .55em; color: var(--marinho); }
+.ff-cred-foto img { width: 100%; height: 100%; object-fit: cover; }
+.ff-cred-listras { position: absolute; left: 480px; top: 452px; width: 60px; height: 176px; background: repeating-linear-gradient(var(--branco) 0 18px, var(--marinho) 18px 36px); }
+.ff-cred-info { position: absolute; left: 230px; top: 452px; width: 250px; height: 250px; background: var(--marinho); }
+.ff-cred-nome { position: absolute; left: 18px; top: 26px; right: 8px; color: var(--amarelo); transform: skewX(-9deg); transform-origin: left; font-family: var(--font-burn); text-transform: uppercase; }
+.ff-cred-nome b { display: block; font-weight: 800; font-size: 82px; line-height: .9; white-space: nowrap; }
+.ff-cred-nome i { display: block; font-style: normal; font-weight: 300; font-size: 62px; line-height: 1; white-space: nowrap; }
+.ff-cred-funcao { position: absolute; left: 0; bottom: 0; width: 100%; height: 74px; display: flex; align-items: center; padding-left: 18px; box-sizing: border-box; }
+.ff-cred-funcao span { color: var(--branco); font: 800 40px/1 var(--font-burn); transform: skewX(-9deg); text-transform: uppercase; }
+.ff-botton { position: relative; border-radius: 50%; overflow: hidden; display: inline-block; }
+.ff-post-estrelas { position: absolute; left: 0; right: 0; top: 40px; text-align: center; color: var(--branco); font-size: 54px; letter-spacing: .2em; }
+.ff-post-frase { position: absolute; left: 40px; right: 40px; top: 170px; display: flex; flex-direction: column; align-items: center; gap: 0; }
+.ff-post-rodape { position: absolute; left: 0; right: 0; bottom: 0; }
+.ff-lineup { position: absolute; left: 50px; right: 50px; top: 70px; bottom: 120px; transform: rotate(-2.5deg); padding: 40px 36px; display: flex; flex-direction: column; justify-content: space-around; color: var(--branco); }
+.ff-lineup-linha { display: flex; justify-content: center; gap: .25em; align-items: baseline; text-transform: uppercase; line-height: 1; white-space: nowrap; }
+.ff-lineup-sep { margin: 0 .2em; }
+.ff-atr-foto { position: absolute; left: 60px; right: 60px; top: 0; bottom: 64px; overflow: hidden; }
+.ff-atr-foto img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.6); mix-blend-mode: multiply; }
+.ff-atr-tom { position: absolute; inset: 0; mix-blend-mode: screen; }
+.ff-atr-vazio { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 800 30px/1 var(--font-burn); letter-spacing: .4em; color: var(--marinho); background-color: var(--branco); background-image: radial-gradient(var(--azul-claro) 32%, transparent 34%); background-size: 16px 16px; }
+.ff-atr-borda { position: absolute; top: 0; bottom: 0; width: 60px; overflow: hidden; }
+.ff-atr-borda-e { left: 0; } .ff-atr-borda-d { right: 0; }
+.ff-atr-nomes { position: absolute; left: 70px; right: 70px; top: 960px; display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: nowrap; }
+.ff-atr-convida { flex: none; width: 96px; height: 96px; border-radius: 50%; background: var(--verde); color: var(--azul); display: flex; align-items: center; justify-content: center; font: 400 34px/1 var(--font-enligas); }
