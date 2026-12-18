@@ -1,0 +1,15 @@
+<!-- @dsCard group="Marca" height=300 subtitle="Horizontal e vertical, cores e lockup com losango" -->
+<!doctype html>
+<html data-theme="manual"><head><link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../components/bundle.css"><script src="../components/lib/react.production.min.js"></script><script src="../components/lib/react-dom.production.min.js"></script><script src="../components/bundle.js"></script><meta charset="utf-8"><style>
+body{margin:0}.g{display:grid;grid-template-columns:1.4fr 1.4fr 1fr 1fr 1fr;height:300px}
+.g>div{display:flex;align-items:center;justify-content:center}
+</style></head><body><div id="root"></div>
+<script>
+var F=window.FestivalDoBrasil,h=React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'g'},
+ h('div',{style:{background:'var(--branco)'}},h(F.Logo,{versao:'horizontal',largura:240})),
+ h('div',{style:{background:'var(--azul)'}},h(F.Logo,{versao:'horizontal',cor:'branco',largura:200,losango:true,corLosango:'ciano'})),
+ h('div',{style:{background:'var(--branco)'}},h(F.Logo,{versao:'vertical',largura:150})),
+ h('div',{style:{background:'var(--azul)'}},h(F.Logo,{versao:'vertical',cor:'branco',sombra:'marinho',largura:140,losango:true,corLosango:'amarelo'})),
+ h('div',{style:{background:'var(--amarelo)'}},h(F.Logo,{versao:'compacto',cor:'azul',largura:170}))));
+</script></body></html>

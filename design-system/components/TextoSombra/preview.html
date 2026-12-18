@@ -1,0 +1,20 @@
+<!-- @dsCard group="Tipografia aplicada" height=360 subtitle="Frases de cartaz com sombra sólida deslocada" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0}.g{display:grid;grid-template-columns:1fr 1fr 1fr;height:360px}.g>div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center}</style></head><body><div id="root"></div>
+<script>
+var F=window.FestivalDoBrasil,h=React.createElement,T=F.TextoSombra;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'g'},
+ h('div',{style:{background:'var(--laranja)'}},
+   h(T,{familia:'relaxe',tamanho:64,cor:'verde-bandeira',sombra:'amarelo',as:'div'},'AQUI É'),
+   h(T,{familia:'relaxe',tamanho:64,cor:'azul-claro',sombra:'amarelo',as:'div'},'BRASIL'),
+   h(T,{familia:'relaxe',tamanho:64,cor:'verde-bandeira',sombra:'amarelo',as:'div'},'COM S')),
+ h('div',{style:{background:'var(--verde-bandeira)'}},
+   h(T,{familia:'relaxe',tamanho:40,cor:'branco',sombra:'marinho',as:'div'},'O BRASIL'),
+   h(T,{familia:'relaxe',tamanho:58,cor:'amarelo',sombra:'marinho',as:'div'},'NÃO CABE'),
+   h(T,{familia:'relaxe',tamanho:46,cor:'branco',sombra:'marinho',as:'div'},'NO QUINTAL')),
+ h('div',{style:{background:'var(--branco)'}},
+   h(T,{familia:'enligas',tamanho:62,cor:'azul-claro',as:'div'},'verás que um'),
+   h(T,{familia:'enligas',tamanho:62,cor:'azul-claro',as:'div'},'filho teu'),
+   h(T,{familia:'enligas',tamanho:62,cor:'vermelho',as:'div'},'não foge'),
+   h(T,{familia:'enligas',tamanho:62,cor:'azul-claro',as:'div'},'à luta'))));
+</script></body></html>

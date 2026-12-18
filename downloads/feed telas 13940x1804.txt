@@ -1,0 +1,6 @@
+screen name	head	output rect x pos	output rect y pos	output rect width	output rect height	source rect x pos	source rect y pos	source rect width	source rect height	locked	rotation
+1	1	0	0	2788	1804	0	0	2788	1804	0	0
+2	2	0	0	3280	1722	2788	0	3280	1722	0	0
+3	3	0	0	1804	1804	6068	0	1804	1804	0	0
+4	4	0	0	3280	1722	7872	0	3280	1722	0	0
+5	5	0	0	2788	1804	11152	0	2788	1804	0	0
