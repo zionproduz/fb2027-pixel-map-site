@@ -1,0 +1,276 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Festival do Brasil — galeria do design system</title>
+<link rel="stylesheet" href="tokens.css"><style>body{margin:0;background:#f2f2f2;font-family:var(--font-burn)}header{padding:28px 32px;background:var(--azul);color:var(--branco)}h1{margin:0;font-weight:800;font-size:56px;line-height:.95}h1+p{margin:10px 0 0;font-weight:800;letter-spacing:.55em;font-size:14px}
+section{margin:24px auto;max-width:980px}h2{font-weight:800;font-size:15px;letter-spacing:.55em;margin:0 0 8px;color:var(--marinho)}iframe{display:block;width:960px;border:0;background:#fff}</style><style>.tok{background:#fff;padding:20px 24px}.tok h3{font-weight:800;font-size:13px;letter-spacing:.3em;margin:22px 0 6px;color:var(--marinho)}.tok p,.tok li,.tok td,.tok th{font-family:Barlow,"Arial Narrow",Arial,sans-serif;font-size:13px;line-height:1.45;color:#15181d}.tok a{color:var(--azul)}.tok table{border-collapse:collapse;width:100%}.tok th{text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#555}.tok td,.tok th{padding:5px 8px 5px 0;border-bottom:1px solid #ddd;vertical-align:top}.tok code{font-size:12px}.tok .sw{display:inline-block;width:28px;height:18px;border:1px solid #999}.tok ul{margin:4px 0;padding-left:18px}</style><!--TOKENSCSS--><style></style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap"><style>.tok{background:#fff;padding:20px 24px}.tok h3{font-weight:800;font-size:13px;letter-spacing:.3em;margin:22px 0 6px;color:var(--marinho)}.tok p,.tok li,.tok td,.tok th{font-family:Barlow,"Arial Narrow",Arial,sans-serif;font-size:13px;line-height:1.45;color:#15181d}.tok a{color:var(--azul)}.tok table{border-collapse:collapse;width:100%}.tok th{text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#555}.tok td,.tok th{padding:5px 8px 5px 0;border-bottom:1px solid #ddd;vertical-align:top}.tok code{font-size:12px}.tok .sw{display:inline-block;width:28px;height:18px;border:1px solid #999}.tok ul{margin:4px 0;padding-left:18px}.ia pre{white-space:pre-wrap;font:13px/1.5 Consolas,monospace;background:#f2f2f2;border-left:4px solid var(--azul);padding:12px 14px;margin:10px 0 0}.ia button{font:400 15px/1 Chunk,"Arial Black",sans-serif;letter-spacing:.04em;background:var(--amarelo);color:#000;border:0;padding:12px 16px;cursor:pointer;box-shadow:4px 4px 0 #000}</style><style>/* camadas comuns: recorte do padrão, brilho, faixa ornamental e textura */
+.ex-padrao { position:absolute; top:0; right:0; width:min(320px,34%); height:72px;
+  background: var(--marinho) url('assets/Padrao/padrao-bandeiras.svg') right top / auto 300% no-repeat; }
+.ex-brilho { position:absolute; width:26px; aspect-ratio:185/194; background:var(--branco);
+  -webkit-mask: url('assets/Elementos/brilho.svg') center / contain no-repeat;
+          mask: url('assets/Elementos/brilho.svg') center / contain no-repeat; }
+.ex-orn { position:absolute; left:0; right:0; height:22px; opacity:.9;
+  background: url('assets/Elementos/ornamento-faixa.svg') left center / auto 100% repeat-x; }
+.ex-tira { position:absolute; left:0; right:0; bottom:0; height:48px;
+  background: var(--marinho) url('assets/Padrao/padrao-bandeiras.svg') center / cover; }
+.ex-tex { position:absolute; inset:0; z-index:3; pointer-events:none; mix-blend-mode:multiply; opacity:.35;
+  background: url('assets/Texturas/grit01.png') center / cover no-repeat,
+              url('assets/Texturas/halftone01.png') 30% 40% / cover no-repeat; }/* nível 1: miolo de leitura (texto, subtítulo, botão, tabela) */
+.ex1 { background:#fff; padding:28px; font-family: var(--font-barlow); color:#15181d; }
+.ex1 h4 { display:flex; align-items:baseline; gap:14px; margin:0 0 16px; padding-top:14px;
+  border-top:4px solid var(--preto); font: 800 40px/.95 var(--font-burn); text-transform:uppercase; }
+.ex1 h4 span { font: 400 .5em/1 var(--font-chunk); background:var(--amarelo); color:var(--preto);
+  padding:8px 10px; align-self:center; }
+.ex1 p { max-width:72ch; font-size:16px; margin:0 0 16px; }
+.ex1 .botao { display:inline-block; font: 400 18px/1 var(--font-chunk); text-transform:uppercase;
+  letter-spacing:.03em; background:var(--amarelo); color:var(--preto); text-decoration:none; padding:14px 20px; }
+.ex1 .botao:hover { background:#333; color:var(--amarelo); }
+.ex1 table { border-collapse:collapse; width:100%; margin-top:18px; font-variant-numeric:tabular-nums; font-size:15px; }
+.ex1 th, .ex1 td { text-align:left; padding:8px 12px 8px 0; border-bottom:1px solid #d0d0d0; }
+.ex1 th { font-weight:700; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:#555; }/* nível 2: abertura de seção = faixa de key visual */
+.ex2 { --cor:var(--azul); --letra:var(--branco); --sombra:var(--vermelho); --acento:var(--amarelo);
+  position:relative; overflow:hidden; isolation:isolate; background:var(--cor); color:var(--letra);
+  padding:56px 32px 104px; font: 800 96px/.9 var(--font-burn); text-transform:uppercase;
+  text-shadow: .035em .06em 0 var(--sombra); }                       /* sombra sólida, sem desfoque */
+.ex2 small { display:block; margin-bottom:24px; font: 400 24px/1 var(--font-chunk);
+  letter-spacing:.06em; color:var(--acento); text-shadow:none; }
+.ex2.vermelho { --cor:var(--vermelho); --sombra:var(--azul); }
+.ex2.amarelo  { --cor:var(--amarelo); --sombra:var(--azul-claro); --acento:var(--roxo); }
+.ex2.roxo     { --cor:var(--roxo); --sombra:#2b0058; }/* nível 3: capa = key visual completo */
+.ex3 { position:relative; overflow:hidden; isolation:isolate; background:var(--azul); padding:64px 32px 72px; }
+.ex3 .logo { position:relative; z-index:2; width:min(620px,70%); aspect-ratio:803/291; }
+.ex3 .logo span { position:absolute; inset:0; background:var(--vermelho);   /* extrusão: a mesma máscara repetida e deslocada */
+  -webkit-mask: url('assets/Logos/fb-logo-horizontal-white.svg') center / contain no-repeat;
+          mask: url('assets/Logos/fb-logo-horizontal-white.svg') center / contain no-repeat;
+  transform: translate(calc(var(--k) * .28%), calc(var(--k) * .78%)); }
+.ex3 .logo span.topo { background:var(--branco); }                         /* a de cima, sem deslocamento */
+.ex3 .losango { position:absolute; right:-14%; bottom:2%; width:15%; aspect-ratio:362.42/235.75; background:var(--ciano);
+  -webkit-mask: url('assets/Elementos/losango-bandeira.svg') center / contain no-repeat;
+          mask: url('assets/Elementos/losango-bandeira.svg') center / contain no-repeat; }
+.ex3 .data { position:absolute; z-index:2; right:32px; top:72px; margin:0; font: 400 34px/1.15 var(--font-chunk);
+  color:var(--amarelo); text-align:center; letter-spacing:.06em; }
+.ex3 h1 { position:relative; z-index:2; margin:36px 0 0; font: 800 88px/.9 var(--font-burn); text-transform:uppercase;
+  color:var(--amarelo); text-shadow: .03em .05em 0 var(--vermelho); }.como .ex-vivo{margin:10px 0 6px;border:1px solid #ddd}.como details{margin:0 0 18px}.como summary{cursor:pointer;font:600 13px Barlow,Arial,sans-serif;color:var(--azul)}.como pre{white-space:pre-wrap;font:12px/1.45 Consolas,monospace;background:#f2f2f2;padding:12px 14px;margin:6px 0 0;overflow-x:auto}</style></head><body>
+<header><h1>FESTIVAL DO BRASIL</h1><p>DESIGN SYSTEM · 05 JAN 2027</p></header>
+<!--TOKENS-->
+<section class="tok ia"><h2>PARA MODELOS DE IA</h2>
+<p>Mandou este link para um modelo de IA (Claude, ChatGPT e outros)? Cole o texto abaixo junto. A mesma coisa está em texto puro em <a href="https://zionproduz.github.io/fb2027-pixel-map-site/design-system/llms.txt">https://zionproduz.github.io/fb2027-pixel-map-site/design-system/llms.txt</a>.</p>
+<button type="button" onclick="navigator.clipboard.writeText(document.getElementById('prompt-ia').innerText);this.textContent='COPIADO'">COPIAR O PROMPT</button>
+<pre id="prompt-ia">Você vai criar peças para o Festival do Brasil (festa popular, 05 de janeiro de 2027, Brasília). Use só o design system publicado em https://zionproduz.github.io/fb2027-pixel-map-site/design-system/galeria.html.
+Leia nesta ordem: as regras (README.md), os tokens (tokens.json; tokens.css já traz as variáveis e as fontes) e os assets (logos, elementos, padrão de bandeiras e texturas), todos em https://zionproduz.github.io/fb2027-pixel-map-site/design-system/.
+Conceito: cartaz lambe-lambe brasileiro. Cores puras a 100%, letras pesadas e apertadas, bandeiras dos estados recortadas em módulos geométricos e textura de impressão gasta por cima.
+Regras que não se quebram:
+- Cores só da paleta, sempre chapadas: azul #0024ff, amarelo #ffed00, vermelho #ff0000, verde #00ff18, ciano #00fff6, roxo #5600af, laranja #fdb913, verde-bandeira #00a912, marinho #172f54, azul-claro #1163f6, branco e preto. Texto sobre cada fundo pela tinta-sobre-&lt;cor&gt;; destaque pelo acento-sobre-&lt;cor&gt;.
+- Nada de degradê, transparência suave, cantos arredondados de interface, sombra desfocada, ícones de terceiros ou emoji.
+- Títulos em TBJ Burn ExtraBold, caixa alta, entrelinha fechada, com sombra sólida deslocada. Data, números e frases curtas largas em Chunk, caixa alta. Frases poéticas e hino em Enligas, caixa baixa. Texto corrido em Barlow.
+- A data é sempre 05 JAN 2027 (no post de atração, 05 JAN 2027 - BSB), com o brilho como separador.
+- O logo nunca é redigitado com fonte: use os SVGs de assets/Logos (horizontal, vertical, compacto; versões -white), com área de proteção de cerca de 7% da largura.
+- Padrão de bandeiras: recorte, nunca deforme; dentro dele só marinho, azul-claro, vermelho, branco, laranja e verde-bandeira.
+- Texturas (grit, dirt, halftone, rolled ink, ink tex) em multiplicar sobre a peça pronta, intensidade 0,25 a 0,6.
+- Escreva em português do Brasil, tom popular e afirmativo, frases curtas de faixa de rua. O nome é Festival do Brasil (o 4 de FESTIV4L só existe no logo).
+Para montar páginas e peças, siga as receitas da seção COMO USAMOS (três níveis de complexidade, com código): camadas chapadas empilhadas, sombra sólida deslocada e a sujeira por último.
+Quando algo não estiver no design system (um vetor que não veio, uma peça sem componente), não invente: diga o que falta.</pre></section>
+<section class="tok"><h2>REGRAS</h2>
+<p>O conteúdo do <a href="README.md">README.md</a>: voz, logo, cor, tipografia, elementos, peças e iconografia.</p>
+<p>Identidade do <b>Festival do Brasil</b>, festa popular de <b>05 de janeiro de 2027</b>. Pense num cartaz lambe-lambe brasileiro: cores puras a 100%, letras pesadas e apertadas, bandeiras dos estados recortadas em módulos geométricos e textura de impressão gasta por cima. Não use degradê, transparência suave, cantos arredondados de interface nem sombra desfocada.</p>
+<h3>Voz e conteúdo</h3>
+<ul>
+<li>Escreva em português do Brasil, com tom popular e afirmativo. Use frases curtas, de faixa de rua: “Brasil segue em frente”, “Aqui é Brasil com S”, “O Brasil não cabe no quintal de ninguém”.</li>
+<li>Trechos de hino e canção popular vão em caixa baixa, em <code>enligas-display</code> (ex.: “verás que um filho teu não foge à luta”). As palavras de força ganham outra cor (“não foge” em <code>vermelho</code>, o resto em <code>azul-claro</code>).</li>
+<li>O local é Brasília: nos posts de atração, a data vem como <code>05 JAN 2027 - BSB</code>.</li>
+<li>A data aparece em toda peça, sempre como <code>05 JAN 2027</code>. Nos key visuals, empilhada em três linhas; nos cartazes, em linha com o <code>brilho</code> como separador (componente <code>Data</code>).</li>
+<li>O nome é <b>Festival do Brasil</b> (era Festival do Futuro até dez/2026). O “4” no lugar do A (FESTIV4L) existe só no logo; em texto corrido, escreva normal.</li>
+<li>Em peças de equipe, o nome da área vai em caixa alta (DIREÇÃO, ROTEIRO, CASTING / LINEUP…), com barra para separar duplas.</li>
+<li>Não use emoji. Para estrelas em texto, use ★★★★ (quatro, como na faixa “BRASIL SEGUE EM FRENTE ★★★★”).</li>
+</ul>
+<h3>Logo</h3>
+<p>Vetores de <code>festival do brasil.ai</code> (IDV de 04/12/2026), todos em <code>azul-logo</code> no arquivo. Três versões:</p>
+<ul>
+<li><b>Horizontal</b> (aplicação principal, <code>Logos/fb-logo-horizontal.svg</code>): FESTIV4L em cima, <i>do</i> BRASIL embaixo. Sobre <code>branco</code> é sempre <code>azul-logo</code>; sobre fundo de cor, em <code>branco</code> ou na tinta do key visual.</li>
+<li><b>Vertical</b> (<code>Logos/fb-logo-vertical.svg</code>): FES / TIV4L·do / BRA / SIL. É a assinatura dos cartazes, capas, crachá e brindes (copo, ecobag, bottons, capinha).</li>
+<li><b>Compacto</b> (<code>Logos/fb-logo-compacto.svg</code>): FES / TIV4L·do / BRASIL, para espaço quase quadrado (ecobag amarela).</li>
+<li>Cada versão tem um <code>-white.svg</code>. Para outra tinta, use o componente <code>Logo</code> (<code>versao</code>: <code>horizontal</code>, <code>vertical</code> ou <code>compacto</code>).</li>
+<li>O logo é desenhado com letras de quatro famílias: Burn (FE, TIV), Baserio (o S com laço), Chunk (4, L, BRASIL) e Enligas (o “do”). Nunca redigite o logo com fonte; use o vetor.</li>
+<li><b>Área de proteção</b>: deixe livre em volta do logo uma margem de cerca de 7% da largura dele.</li>
+<li><b>Lockup com losango</b>: no vertical, o <code>losango-bandeira</code> fica à direita do “BRA”; no horizontal, depois de “BRASIL”. Cor em <code>acento-sobre-&lt;fundo&gt;</code>. O componente <code>Logo</code> com <code>losango</code> faz isso. No key visual o losango não encosta no logo: vai grande no canto superior direito, ao lado da data.</li>
+<li>Nos cartazes de frase aparece também uma assinatura em duas linhas, FESTIVAL / <i>do</i> BRASIL com losango, sem o “4”. Ela não veio em vetor: não redesenhe; use o horizontal ou peça o arquivo.</li>
+<li><b>Sombra de key visual</b>: o logo ganha uma extrusão sólida para baixo e à direita, sem desfoque, com contorno fino da cor do fundo (ver a tabela em Cor). Use só em key visual e cartaz; nunca em assinatura pequena.</li>
+</ul>
+<h3>Cor</h3>
+<ul>
+<li>A paleta são as dez cores da prancha Cores: <code>verde</code>, <code>azul</code>, <code>amarelo</code>, <code>vermelho</code>, <code>ciano</code>, <code>roxo</code>, <code>laranja</code>, <code>verde-bandeira</code>, <code>marinho</code>, <code>azul-claro</code>. Complete com <code>branco</code> e <code>preto</code>. Use cada cor sempre chapada.</li>
+<li>O texto sobre cada fundo segue <code>tinta-sobre-&lt;cor&gt;</code>: <code>preto</code> sobre <code>verde</code>, <code>amarelo</code>, <code>ciano</code> e <code>laranja</code>; <code>branco</code> sobre o resto. Branco sobre <code>vermelho</code> (4,0:1) e sobre <code>verde-bandeira</code> (3,1:1) só serve para títulos de 24px ou mais.</li>
+<li>O acento de cada fundo segue <code>acento-sobre-&lt;cor&gt;</code>, igual às capas de WhatsApp (ex.: <code>amarelo</code> + <code>preto</code> + losango <code>vermelho</code>).</li>
+<li>As quatro variações de key visual (componente <code>KeyVisual</code>):</li>
+</ul>
+<table><thead><tr><th>variação</th><th>fundo</th><th>letra</th><th>sombra</th><th>data</th><th>losango</th></tr></thead><tbody><tr><td>azul-amarelo</td><td><code>azul</code></td><td><code>amarelo</code></td><td><code>verde</code></td><td><code>ciano</code></td><td><code>branco</code></td></tr><tr><td>azul</td><td><code>azul</code></td><td><code>branco</code></td><td><code>vermelho</code></td><td><code>ciano</code></td><td><code>branco</code></td></tr><tr><td>amarelo</td><td><code>amarelo</code></td><td><code>branco</code></td><td><code>azul</code></td><td><code>roxo</code></td><td><code>ciano</code></td></tr><tr><td>roxo</td><td><code>roxo</code></td><td><code>branco</code></td><td><code>amarelo</code></td><td><code>amarelo</code></td><td><code>ciano</code></td></tr></tbody></table>
+<ul>
+<li>O padrão de bandeiras usa uma subpaleta própria: <code>marinho</code>, <code>azul-claro</code>, <code>vermelho</code>, <code>branco</code>, <code>laranja</code>, <code>verde-bandeira</code>. Não coloque <code>verde</code> neon, <code>ciano</code> nem <code>roxo</code> dentro do padrão.</li>
+</ul>
+<h3>Tipografia</h3>
+<ul>
+<li><b>Principais.</b> <code>burn-display</code> (TBJ Burn ExtraBold) para chamadas, títulos e atrações. <code>chunk-display</code> (Chunk) para frases curtas largas e para a data. As duas vão sempre em caixa alta.</li>
+<li><b>Secundárias.</b> <code>enligas-display</code> (Enligas, caixa baixa, entrelinha 0,756) para frases poéticas. <code>relaxe-display</code> (Relaxe, caixa alta irregular) para frases de cartaz. O arquivo da Relaxe não desenha acentos: se a frase tem Á, Ã, É ou Ç, desenhe o acento à parte ou troque por Burn ou Chunk.</li>
+<li><b>Rótulos.</b> <code>rotulo</code> (Burn ExtraBold 32,2px, letras espaçadas) para títulos de seção. <code>rotulo-aplicacao</code> (Burn Light + Burn ExtraBold) para legendas de duas palavras, como “APLICAÇÃO <b>PRINCIPAL</b>”.</li>
+<li><b>Capas de equipe.</b> <code>capa-area</code> (Barlow Regular) no nome da área, em arco.</li>
+<li><b>Baserio</b> serve só para o S do logo.</li>
+<li>Componha os títulos empilhados, com entrelinha fechada. Na mesma frase, misture tamanhos e famílias (“o BRASIL / NÃO CABE / no QUINTAL / de NINGUÉM”). Dê a cada linha uma cor e uma sombra sólida deslocada (<code>TextoSombra</code>).</li>
+</ul>
+<h3>Elementos, padrão e textura</h3>
+<ul>
+<li><b>Formas</b> (<code>Forma</code>, vetores em <code>Elementos/</code>): brilho, losango-bandeira, cata-vento, xadrez-diagonal, sol e estrela. Use sempre chapadas, em uma cor da paleta, espalhadas como pontuação. O brilho é o separador de data e o “cintilar” em volta do logo.</li>
+<li><b>Faixa ornamental</b> (<code>Ornamento</code>, <code>Faixa</code>): arabesco branco com estrelas e o olho-bandeira (<code>amarelo</code> e <code>azul</code> fixos). Vai no rodapé dos key visuals, repetida e intercalada com “BRASIL SEGUE EM FRENTE ★★★★”, e nas laterais dos cartazes.</li>
+<li><b>Padrão de bandeiras</b> (<code>Padrao</code>, <code>Padrao/padrao-bandeiras.svg</code>): mosaico de módulos de 128px (15 × 8,5 em 1920×1080) feito com as bandeiras dos estados. Use como moldura de cartaz, faixa no topo do key visual e superfície de brinde (copo, ecobag, credencial). Recorte o padrão; não deforme.</li>
+<li><b>Texturas</b> (<code>Textura</code>, <code>Texturas/</code>): grit, dirt, halftone, rolled ink e ink tex, em preto sobre transparente. Aplique em multiplicar sobre a peça pronta, com intensidade entre 0,25 e 0,6.</li>
+</ul>
+<h3>Peças</h3>
+<ul>
+<li><b>Capa de WhatsApp</b> (<code>CapaPerfil</code>): logo vertical + losango + nome da área em arco, nas dez combinações do <code>Perfil whatsapp.ai</code> (a IDV nova ainda não refez as capas; a composição foi adaptada ao logo novo).</li>
+<li><b>Key visual 16:9</b> (<code>KeyVisual</code>): logo horizontal ocupando a largura toda, data empilhada e losango grande no canto superior direito, faixa do padrão no topo à direita, brilhos, faixa ornamental no rodapé e textura.</li>
+<li><b>Cartaz de frase 1080×1440</b> (<code>Cartaz</code>): moldura de padrão, miolo de cor chapada, logo no topo, frase empilhada no meio e data em linha embaixo.</li>
+<li><b>Posts 1080×1350</b>: <code>PostFrase</code> (frase sobre o padrão), <code>PostLineup</code> (painel girado com os nomes) e <code>PostAtracao</code> (foto em retícula duotone e nomes com selo “convida”). Todos fecham com <code>FaixaData</code>.</li>
+<li><b>Crachá 54×86 mm</b> (<code>Credencial</code>): padrão, logo vertical, foto, nome em <code>amarelo</code> sobre <code>marinho</code> e faixa de função.</li>
+<li><b>Botton</b> (<code>Botton</code>): as quatro artes da prancha.</li>
+<li><b>Brindes</b>: ecobag, copo, camiseta, boné, body, toalha, pulseira, caderno e capinha não têm componente. Siga os mockups em <code>Aplicacoes/</code>: padrão de bandeiras cobrindo a peça com o logo vertical aplicado, ou campo chapado (<code>amarelo</code>, <code>vermelho</code>) com logo e frase em <code>enligas-display</code>.</li>
+<li>Os mockups de todas as pranchas e as peças finais estão em <code>Aplicacoes/</code>.</li>
+<li><b>Avatar das redes</b>: o perfil usa um monograma “4L” num círculo. O vetor não veio nos arquivos; não redesenhe, peça o arquivo.</li>
+<li><b>Cartazes da IDV nova</b> (<code>Aplicacoes/cartaz-*.jpg</code>): logo vertical grande sobre faixa diagonal (azul, verde, amarelo), frases (“Aqui é Brasil com S”, “Eu acredito é na rapaziada”, “Minha carne é de carnaval”, “Puro suco de Brasil”, “Rede social melhor que essa não há”), cartaz da mão (Lula) e os seis bichos em gravura colorida (capivara, caramelo, lobo-guará, mico-leão, onça, tucano) com o logo vertical em faixa diagonal.</li>
+</ul>
+<h3>Iconografia</h3>
+<p>A marca não tem biblioteca de ícones: as seis formas de composição fazem esse papel. Não use ícones de linha de terceiros nem emoji.</p></section>
+<section class="tok como"><h2>COMO USAMOS</h2><p>As receitas dos nossos cadernos (<a href="https://zionproduz.github.io/fb2027-caderno-tecnico/completo/">caderno técnico</a> e <a href="https://zionproduz.github.io/fb2027-pixel-map-site/">caderno de pixel map</a>), em três níveis de complexidade. Cada exemplo abaixo está montado ao vivo, com os arquivos deste design system; o código vem embaixo. A regra é empilhar camadas chapadas: fundo de cor, recorte do padrão, brilhos, letra com sombra sólida deslocada, faixa ornamental, tira do padrão e, por último, a sujeira (grit + halftone em multiplicar, 0,35). Quanto mais importante a peça, mais camadas; o texto de leitura fica limpo.</p><h3>Nível 1 · miolo de leitura</h3><p>Páginas, tabelas, listas. Sem textura nem sombra: Barlow, Burn nos subtítulos, Chunk em botões e números.</p><div class="ex-vivo"><div class="ex1">
+  <h4><span>2.1</span> Pixel map do palco</h4>
+  <p>Texto corrido em Barlow. Subtítulo em Burn com filete preto de 4 px em cima e o número em Chunk num selo amarelo.</p>
+  <a class="botao" href="#">Download ↓</a>
+  <table><thead><tr><th>Tela</th><th>Resolução</th></tr></thead>
+  <tbody><tr><td>01</td><td>2.788 × 1.804</td></tr><tr><td>02</td><td>3.280 × 1.722</td></tr></tbody></table>
+</div></div><details><summary>Código (CSS + HTML)</summary><pre>/* nível 1: miolo de leitura (texto, subtítulo, botão, tabela) */
+.ex1 { background:#fff; padding:28px; font-family: var(--font-barlow); color:#15181d; }
+.ex1 h4 { display:flex; align-items:baseline; gap:14px; margin:0 0 16px; padding-top:14px;
+  border-top:4px solid var(--preto); font: 800 40px/.95 var(--font-burn); text-transform:uppercase; }
+.ex1 h4 span { font: 400 .5em/1 var(--font-chunk); background:var(--amarelo); color:var(--preto);
+  padding:8px 10px; align-self:center; }
+.ex1 p { max-width:72ch; font-size:16px; margin:0 0 16px; }
+.ex1 .botao { display:inline-block; font: 400 18px/1 var(--font-chunk); text-transform:uppercase;
+  letter-spacing:.03em; background:var(--amarelo); color:var(--preto); text-decoration:none; padding:14px 20px; }
+.ex1 .botao:hover { background:#333; color:var(--amarelo); }
+.ex1 table { border-collapse:collapse; width:100%; margin-top:18px; font-variant-numeric:tabular-nums; font-size:15px; }
+.ex1 th, .ex1 td { text-align:left; padding:8px 12px 8px 0; border-bottom:1px solid #d0d0d0; }
+.ex1 th { font-weight:700; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:#555; }
+
+&lt;div class=&quot;ex1&quot;&gt;
+  &lt;h4&gt;&lt;span&gt;2.1&lt;/span&gt; Pixel map do palco&lt;/h4&gt;
+  &lt;p&gt;Texto corrido em Barlow. Subtítulo em Burn com filete preto de 4 px em cima e o número em Chunk num selo amarelo.&lt;/p&gt;
+  &lt;a class=&quot;botao&quot; href=&quot;#&quot;&gt;Download ↓&lt;/a&gt;
+  &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Tela&lt;/th&gt;&lt;th&gt;Resolução&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;&lt;tr&gt;&lt;td&gt;01&lt;/td&gt;&lt;td&gt;2.788 × 1.804&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;02&lt;/td&gt;&lt;td&gt;3.280 × 1.722&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;/div&gt;</pre></details><h3>Nível 2 · abertura de seção</h3><p>Uma faixa de key visual por seção, alternando as variações do manual (azul + sombra vermelha, vermelho + sombra azul, amarelo + sombra azul-claro, roxo + sombra roxo-escuro). Classes prontas: <code>.ex2</code>, <code>.ex2.vermelho</code>, <code>.ex2.amarelo</code>, <code>.ex2.roxo</code>.</p><div class="ex-vivo"><div class="ex2">
+  <span class="ex-padrao"></span>                                     <!-- 1. recorte do padrão no canto -->
+  <span class="ex-brilho" style="right:14%;top:42%"></span>           <!-- 2. brilhos como pontuação -->
+  <span class="ex-brilho" style="right:36%;top:18%;width:18px"></span>
+  <small>Seção 02</small>Vídeo                                        <!-- 3. rótulo em Chunk + título em Burn -->
+  <span class="ex-orn" style="bottom:58px"></span>                    <!-- 4. faixa ornamental -->
+  <span class="ex-tira"></span>                                       <!-- 5. tira do padrão no rodapé -->
+  <span class="ex-tex"></span>                                        <!-- 6. sujeira por cima de tudo -->
+</div></div><details><summary>Código (CSS + HTML)</summary><pre>/* nível 2: abertura de seção = faixa de key visual */
+.ex2 { --cor:var(--azul); --letra:var(--branco); --sombra:var(--vermelho); --acento:var(--amarelo);
+  position:relative; overflow:hidden; isolation:isolate; background:var(--cor); color:var(--letra);
+  padding:56px 32px 104px; font: 800 96px/.9 var(--font-burn); text-transform:uppercase;
+  text-shadow: .035em .06em 0 var(--sombra); }                       /* sombra sólida, sem desfoque */
+.ex2 small { display:block; margin-bottom:24px; font: 400 24px/1 var(--font-chunk);
+  letter-spacing:.06em; color:var(--acento); text-shadow:none; }
+.ex2.vermelho { --cor:var(--vermelho); --sombra:var(--azul); }
+.ex2.amarelo  { --cor:var(--amarelo); --sombra:var(--azul-claro); --acento:var(--roxo); }
+.ex2.roxo     { --cor:var(--roxo); --sombra:#2b0058; }
+
+&lt;div class=&quot;ex2&quot;&gt;
+  &lt;span class=&quot;ex-padrao&quot;&gt;&lt;/span&gt;                                     &lt;!-- 1. recorte do padrão no canto --&gt;
+  &lt;span class=&quot;ex-brilho&quot; style=&quot;right:14%;top:42%&quot;&gt;&lt;/span&gt;           &lt;!-- 2. brilhos como pontuação --&gt;
+  &lt;span class=&quot;ex-brilho&quot; style=&quot;right:36%;top:18%;width:18px&quot;&gt;&lt;/span&gt;
+  &lt;small&gt;Seção 02&lt;/small&gt;Vídeo                                        &lt;!-- 3. rótulo em Chunk + título em Burn --&gt;
+  &lt;span class=&quot;ex-orn&quot; style=&quot;bottom:58px&quot;&gt;&lt;/span&gt;                    &lt;!-- 4. faixa ornamental --&gt;
+  &lt;span class=&quot;ex-tira&quot;&gt;&lt;/span&gt;                                       &lt;!-- 5. tira do padrão no rodapé --&gt;
+  &lt;span class=&quot;ex-tex&quot;&gt;&lt;/span&gt;                                        &lt;!-- 6. sujeira por cima de tudo --&gt;
+&lt;/div&gt;</pre></details><h3>Nível 3 · capa / key visual</h3><p>A peça principal: logo com extrusão sólida (a máscara do SVG repetida 8 vezes, deslocada para baixo e à direita, a de cima branca), losango, data empilhada em Chunk, título com sombra, padrão, brilhos, ornamento e textura.</p><div class="ex-vivo"><div class="ex3">
+  <span class="ex-padrao"></span>
+  <span class="ex-brilho" style="left:4%;top:12%"></span><span class="ex-brilho" style="left:46%;top:8%;width:18px"></span>
+  <span class="ex-brilho" style="right:6%;top:58%;width:32px"></span>
+  <div class="logo" role="img" aria-label="Festival do Brasil">
+    <span style="--k:7"></span><span style="--k:6"></span><span style="--k:5"></span><span style="--k:4"></span>
+    <span style="--k:3"></span><span style="--k:2"></span><span style="--k:1"></span><span class="topo" style="--k:0"></span>
+    <i class="losango"></i>
+  </div>
+  <p class="data">05<br>JAN<br>2027</p>
+  <h1>Caderno técnico</h1>
+  <span class="ex-orn" style="bottom:14px"></span>
+  <span class="ex-tex"></span>
+</div></div><details><summary>Código (CSS + HTML)</summary><pre>/* nível 3: capa = key visual completo */
+.ex3 { position:relative; overflow:hidden; isolation:isolate; background:var(--azul); padding:64px 32px 72px; }
+.ex3 .logo { position:relative; z-index:2; width:min(620px,70%); aspect-ratio:803/291; }
+.ex3 .logo span { position:absolute; inset:0; background:var(--vermelho);   /* extrusão: a mesma máscara repetida e deslocada */
+  -webkit-mask: url(&#x27;assets/Logos/fb-logo-horizontal-white.svg&#x27;) center / contain no-repeat;
+          mask: url(&#x27;assets/Logos/fb-logo-horizontal-white.svg&#x27;) center / contain no-repeat;
+  transform: translate(calc(var(--k) * .28%), calc(var(--k) * .78%)); }
+.ex3 .logo span.topo { background:var(--branco); }                         /* a de cima, sem deslocamento */
+.ex3 .losango { position:absolute; right:-14%; bottom:2%; width:15%; aspect-ratio:362.42/235.75; background:var(--ciano);
+  -webkit-mask: url(&#x27;assets/Elementos/losango-bandeira.svg&#x27;) center / contain no-repeat;
+          mask: url(&#x27;assets/Elementos/losango-bandeira.svg&#x27;) center / contain no-repeat; }
+.ex3 .data { position:absolute; z-index:2; right:32px; top:72px; margin:0; font: 400 34px/1.15 var(--font-chunk);
+  color:var(--amarelo); text-align:center; letter-spacing:.06em; }
+.ex3 h1 { position:relative; z-index:2; margin:36px 0 0; font: 800 88px/.9 var(--font-burn); text-transform:uppercase;
+  color:var(--amarelo); text-shadow: .03em .05em 0 var(--vermelho); }
+
+&lt;div class=&quot;ex3&quot;&gt;
+  &lt;span class=&quot;ex-padrao&quot;&gt;&lt;/span&gt;
+  &lt;span class=&quot;ex-brilho&quot; style=&quot;left:4%;top:12%&quot;&gt;&lt;/span&gt;&lt;span class=&quot;ex-brilho&quot; style=&quot;left:46%;top:8%;width:18px&quot;&gt;&lt;/span&gt;
+  &lt;span class=&quot;ex-brilho&quot; style=&quot;right:6%;top:58%;width:32px&quot;&gt;&lt;/span&gt;
+  &lt;div class=&quot;logo&quot; role=&quot;img&quot; aria-label=&quot;Festival do Brasil&quot;&gt;
+    &lt;span style=&quot;--k:7&quot;&gt;&lt;/span&gt;&lt;span style=&quot;--k:6&quot;&gt;&lt;/span&gt;&lt;span style=&quot;--k:5&quot;&gt;&lt;/span&gt;&lt;span style=&quot;--k:4&quot;&gt;&lt;/span&gt;
+    &lt;span style=&quot;--k:3&quot;&gt;&lt;/span&gt;&lt;span style=&quot;--k:2&quot;&gt;&lt;/span&gt;&lt;span style=&quot;--k:1&quot;&gt;&lt;/span&gt;&lt;span class=&quot;topo&quot; style=&quot;--k:0&quot;&gt;&lt;/span&gt;
+    &lt;i class=&quot;losango&quot;&gt;&lt;/i&gt;
+  &lt;/div&gt;
+  &lt;p class=&quot;data&quot;&gt;05&lt;br&gt;JAN&lt;br&gt;2027&lt;/p&gt;
+  &lt;h1&gt;Caderno técnico&lt;/h1&gt;
+  &lt;span class=&quot;ex-orn&quot; style=&quot;bottom:14px&quot;&gt;&lt;/span&gt;
+  &lt;span class=&quot;ex-tex&quot;&gt;&lt;/span&gt;
+&lt;/div&gt;</pre></details><details><summary>CSS das camadas comuns</summary><pre>/* camadas comuns: recorte do padrão, brilho, faixa ornamental e textura */
+.ex-padrao { position:absolute; top:0; right:0; width:min(320px,34%); height:72px;
+  background: var(--marinho) url(&#x27;assets/Padrao/padrao-bandeiras.svg&#x27;) right top / auto 300% no-repeat; }
+.ex-brilho { position:absolute; width:26px; aspect-ratio:185/194; background:var(--branco);
+  -webkit-mask: url(&#x27;assets/Elementos/brilho.svg&#x27;) center / contain no-repeat;
+          mask: url(&#x27;assets/Elementos/brilho.svg&#x27;) center / contain no-repeat; }
+.ex-orn { position:absolute; left:0; right:0; height:22px; opacity:.9;
+  background: url(&#x27;assets/Elementos/ornamento-faixa.svg&#x27;) left center / auto 100% repeat-x; }
+.ex-tira { position:absolute; left:0; right:0; bottom:0; height:48px;
+  background: var(--marinho) url(&#x27;assets/Padrao/padrao-bandeiras.svg&#x27;) center / cover; }
+.ex-tex { position:absolute; inset:0; z-index:3; pointer-events:none; mix-blend-mode:multiply; opacity:.35;
+  background: url(&#x27;assets/Texturas/grit01.png&#x27;) center / cover no-repeat,
+              url(&#x27;assets/Texturas/halftone01.png&#x27;) 30% 40% / cover no-repeat; }</pre></details><p>Tudo usa as variáveis do <a href="tokens.css">tokens.css</a> (cores e <code>--font-*</code>). Para a Barlow, inclua o Google Fonts.</p></section><section class="tok"><h2>TOKENS</h2>
+<p>Tudo o que define a identidade, para quem só tem este link. Regras de uso (voz, logo, cor, tipografia, padrão, textura, peças): <a href="README.md">README.md</a>.
+Variáveis: <a href="tokens.css">tokens.css</a> (CSS, com as fontes) e <a href="tokens.json">tokens.json</a> (as mesmas, em JSON, com o uso de cada uma).</p>
+<ul class="links"><li><a href="https://zionproduz.github.io/fb2027-pixel-map-site/design-system/README.md">https://zionproduz.github.io/fb2027-pixel-map-site/design-system/README.md</a></li><li><a href="https://zionproduz.github.io/fb2027-pixel-map-site/design-system/tokens.css">https://zionproduz.github.io/fb2027-pixel-map-site/design-system/tokens.css</a></li><li><a href="https://zionproduz.github.io/fb2027-pixel-map-site/design-system/tokens.json">https://zionproduz.github.io/fb2027-pixel-map-site/design-system/tokens.json</a></li><li><a href="https://zionproduz.github.io/fb2027-pixel-map-site/design-system/galeria.html">https://zionproduz.github.io/fb2027-pixel-map-site/design-system/galeria.html</a></li></ul>
+<h3>Cores</h3><p>Sempre chapadas, sem degradê nem transparência. Tinta = cor do texto sobre o fundo; acento = cor de destaque sobre o fundo. O padrão de bandeiras usa só marinho, azul-claro, vermelho, branco, laranja e verde-bandeira.</p>
+<table><thead><tr><th></th><th>Variável</th><th>Hex</th><th>Tinta</th><th>Acento</th><th>Uso</th></tr></thead><tbody><tr><td><span class="sw" style="background:#00ff18"></span></td><td><code>--verde</code></td><td><code>#00ff18</code></td><td>preto</td><td>branco</td><td>Verde neon. Sombra/extrusão do logo amarelo no key visual azul; fundo da capa TÉCNICA. Texto e logo em `preto` por cima.</td></tr><tr><td><span class="sw" style="background:#0024ff"></span></td><td><code>--azul</code></td><td><code>#0024ff</code></td><td>branco</td><td>verde</td><td>Azul principal. Fundo dos key visuals azuis e da prancha de tipografia; capa ROTEIRO. Texto e logo em `branco` por cima.</td></tr><tr><td><span class="sw" style="background:#ffed00"></span></td><td><code>--amarelo</code></td><td><code>#ffed00</code></td><td>preto</td><td>vermelho</td><td>Amarelo da bandeira. Fundo do key visual amarelo, cartazes e camisetas; letra do logo no key visual azul-amarelo; capa ARTES VISUAIS. Texto em `preto`, nunca `branco` puro sem sombra.</td></tr><tr><td><span class="sw" style="background:#ff0000"></span></td><td><code>--vermelho</code></td><td><code>#ff0000</code></td><td>branco</td><td>azul</td><td>Cor do logo vertical sobre branco; sombra do logo branco no key visual azul; capa DIREÇÃO. `branco` por cima só em texto ≥24px (4,0:1).</td></tr><tr><td><span class="sw" style="background:#00fff6"></span></td><td><code>--ciano</code></td><td><code>#00fff6</code></td><td>preto</td><td>laranja</td><td>Acento: losango-bandeira ao lado do logo nos key visuals, data no key visual azul-amarelo; capa CASTING / LINEUP. `preto` por cima.</td></tr><tr><td><span class="sw" style="background:#5600af"></span></td><td><code>--roxo</code></td><td><code>#5600af</code></td><td>branco</td><td>laranja</td><td>Fundo do key visual roxo, da prancha de elementos e da capa STAGE DESIGN; data no key visual amarelo. `branco` por cima (10,4:1).</td></tr><tr><td><span class="sw" style="background:#fdb913"></span></td><td><code>--laranja</code></td><td><code>#fdb913</code></td><td>preto</td><td>verde</td><td>Amarelo-ouro do padrão de bandeiras; fundo da capa LUL4FEST e acento das capas CASTING e STAGE DESIGN. `preto` por cima.</td></tr><tr><td><span class="sw" style="background:#00a912"></span></td><td><code>--verde-bandeira</code></td><td><code>#00a912</code></td><td>branco</td><td>roxo</td><td>Verde do padrão de bandeiras; fundo do logo vertical branco (manual) e da capa IMPLANTAÇÃO. `branco` por cima só em ≥24px (3,1:1); `preto` 6,7:1.</td></tr><tr><td><span class="sw" style="background:#172f54"></span></td><td><code>--marinho</code></td><td><code>#172f54</code></td><td>branco</td><td>amarelo</td><td>Escuro da marca: módulos do padrão de bandeiras, fundo da capa COORDENAÇÃO DE COMUNICAÇÃO. `branco` por cima (13,4:1).</td></tr><tr><td><span class="sw" style="background:#1163f6"></span></td><td><code>--azul-claro</code></td><td><code>#1163f6</code></td><td>branco</td><td>ciano</td><td>Azul secundário do padrão de bandeiras; sombra do logo no key visual amarelo; fundo da capa ARTE / IDV. `branco` por cima (5,1:1).</td></tr><tr><td><span class="sw" style="background:#ffffff"></span></td><td><code>--branco</code></td><td><code>#ffffff</code></td><td></td><td></td><td>Fundo das aplicações principais do logo; letra do logo nos key visuals azul, amarelo e roxo; tinta das capas de fundo escuro.</td></tr><tr><td><span class="sw" style="background:#000000"></span></td><td><code>--preto</code></td><td><code>#000000</code></td><td></td><td></td><td>Texto das pranchas do manual e tinta das capas de fundo claro (verde, amarelo, ciano, laranja).</td></tr><tr><td><span class="sw" style="background:#0033ff"></span></td><td><code>--azul-logo</code></td><td><code>#0033ff</code></td><td></td><td></td><td>Azul exato do arquivo LOGO FINAL.ai e da prancha Aplicação principal (difere do `azul` #0024FF da prancha Cores). Use só no logo horizontal sobre branco; em todo o resto, `azul`.</td></tr></tbody></table>
+<h3>Tipografia</h3><p>Burn e Chunk sempre em caixa alta; Enligas em caixa baixa; Barlow no texto corrido (não vem na pasta: Google Fonts). Baserio só no S do logo. Nunca redigite o logo: use os SVGs.</p>
+<table><thead><tr><th>Classe</th><th>Grupo</th><th>font-family</th><th>Corpo · entrelinha · peso</th><th>Uso</th></tr></thead><tbody><tr><td><code>.burn-display</code></td><td>Principais</td><td><code>&quot;TBJ Burn&quot;, Impact, &quot;Arial Narrow&quot;, sans-serif</code></td><td>139.6px · 0.913 · 800</td><td>TBJ Burn ExtraBold, sempre caixa alta. Medidas da prancha Tipografias principais (1920px): corpo 139,6, entrelinha 127,45 (0,913). Chamadas, títulos, nome de atração.</td></tr><tr><td><code>.burn-numerais</code></td><td>Principais</td><td><code>&quot;TBJ Burn&quot;, Impact, &quot;Arial Narrow&quot;, sans-serif</code></td><td>91.6px · 1 · 800</td><td>Numerais do Burn como no espécime (91,6px).</td></tr><tr><td><code>.chunk-display</code></td><td>Principais</td><td><code>Chunk, &quot;Arial Black&quot;, sans-serif</code></td><td>103.6px · 1.096 · 400</td><td>Chunk Regular, caixa alta. Espécime: corpo 103,6, entrelinha 113,55 (1,096). Também a data dos key visuals (05 / JAN / 2027, espaçada).</td></tr><tr><td><code>.chunk-numerais</code></td><td>Principais</td><td><code>Chunk, &quot;Arial Black&quot;, sans-serif</code></td><td>90.1px · 1 · 400</td><td>Numerais do Chunk como no espécime (90,1px).</td></tr><tr><td><code>.rotulo</code></td><td>Principais</td><td><code>&quot;TBJ Burn&quot;, Impact, &quot;Arial Narrow&quot;, sans-serif</code></td><td>32.2px · 1.2 · 800 · 0.55em</td><td>Títulos de prancha do manual: Burn ExtraBold 32,2px, letras separadas por espaço (≈0,55em), preto sobre a faixa branca.</td></tr><tr><td><code>.rotulo-aplicacao</code></td><td>Principais</td><td><code>&quot;TBJ Burn&quot;, Impact, &quot;Arial Narrow&quot;, sans-serif</code></td><td>35px · 1.2 · 300 · 0.55em</td><td>Legenda das pranchas de logo: primeira palavra em Burn Light 35px, segunda em Burn ExtraBold, ambas espaçadas.</td></tr><tr><td><code>.enligas-display</code></td><td>Secundárias</td><td><code>Enligas, Georgia, serif</code></td><td>139.6px · 0.756 · 400</td><td>Enligas Regular em caixa baixa, entrelinha bem fechada (105,55 em 139,6 = 0,756). Frases poéticas (camisetas) e o “do” do logo.</td></tr><tr><td><code>.enligas-numerais</code></td><td>Secundárias</td><td><code>Enligas, Georgia, serif</code></td><td>88.4px · 1 · 400</td><td>Numerais do Enligas (88,4px).</td></tr><tr><td><code>.relaxe-display</code></td><td>Secundárias</td><td><code>Relaxe, Chunk, sans-serif</code></td><td>103.6px · 1.096 · 400</td><td>Relaxe Regular, caixa alta, letras irregulares de cartaz. Espécime: 103,6 / 113,55. Ligaduras e alternativas ficam na área privada da fonte (o C com laço de “CORAÇÃO”). O arquivo entregue não desenha acentos: Á, Ã e Ç saem sem diacrítico; nos cartazes os acentos foram aplicados à parte.</td></tr><tr><td><code>.capa-area</code></td><td>Apoio</td><td><code>Barlow, &quot;Arial Narrow&quot;, sans-serif</code></td><td>70px · 1 · 400</td><td>Barlow Regular 70px (artboard 800px) no nome da área, em arco, nas capas de WhatsApp. Fonte do Google, sem arquivo no pacote.</td></tr><tr><td><code>.baserio-s</code></td><td>Apoio</td><td><code>Baserio, &quot;Arial Black&quot;, sans-serif</code></td><td>176px · 1 · 400</td><td>Baserio: só o “S” com laço do logo (FE·S·TIV4L). Não use para texto.</td></tr></tbody></table>
+<h3>Fontes</h3><ul><li><a href="fonts/TBJBurn-ExtraBold.otf">fonts/TBJBurn-ExtraBold.otf</a> (TBJ Burn 800)</li><li><a href="fonts/TBJBurn-Light.otf">fonts/TBJBurn-Light.otf</a> (TBJ Burn 300)</li><li><a href="fonts/Chunk-Regular.otf">fonts/Chunk-Regular.otf</a> (Chunk 400)</li><li><a href="fonts/Enligas.otf">fonts/Enligas.otf</a> (Enligas 400)</li><li><a href="fonts/Relaxe-Regular.otf">fonts/Relaxe-Regular.otf</a> (Relaxe 400)</li><li><a href="fonts/Baserio.ttf">fonts/Baserio.ttf</a> (Baserio 400)</li></ul>
+<h3>Assets</h3><ul><li><b>Logos</b>: <a href="assets/Logos/fb-logo-compacto-white.svg">fb-logo-compacto-white.svg</a>, <a href="assets/Logos/fb-logo-compacto.svg">fb-logo-compacto.svg</a>, <a href="assets/Logos/fb-logo-horizontal-white.svg">fb-logo-horizontal-white.svg</a>, <a href="assets/Logos/fb-logo-horizontal.svg">fb-logo-horizontal.svg</a>, <a href="assets/Logos/fb-logo-vertical-white.svg">fb-logo-vertical-white.svg</a>, <a href="assets/Logos/fb-logo-vertical.svg">fb-logo-vertical.svg</a></li><li><b>Elementos</b>: <a href="assets/Elementos/brilho.svg">brilho.svg</a>, <a href="assets/Elementos/cata-vento.svg">cata-vento.svg</a>, <a href="assets/Elementos/estrela.svg">estrela.svg</a>, <a href="assets/Elementos/losango-bandeira.svg">losango-bandeira.svg</a>, <a href="assets/Elementos/ornamento-faixa.svg">ornamento-faixa.svg</a>, <a href="assets/Elementos/sol.svg">sol.svg</a>, <a href="assets/Elementos/xadrez-diagonal.svg">xadrez-diagonal.svg</a></li><li><b>Padrao</b>: <a href="assets/Padrao/padrao-bandeiras.svg">padrao-bandeiras.svg</a>, <a href="assets/Padrao/padrao-tela-inicial.jpg">padrao-tela-inicial.jpg</a></li><li><b>Texturas</b>: <a href="assets/Texturas/dirt01.png">dirt01.png</a>, <a href="assets/Texturas/dirt02.png">dirt02.png</a>, <a href="assets/Texturas/grit01.png">grit01.png</a>, <a href="assets/Texturas/grit02.png">grit02.png</a>, <a href="assets/Texturas/halftone01.png">halftone01.png</a>, <a href="assets/Texturas/halftone02.png">halftone02.png</a>, <a href="assets/Texturas/ink-tex1.png">ink-tex1.png</a>, <a href="assets/Texturas/ink-tex2.png">ink-tex2.png</a>, <a href="assets/Texturas/rolled-ink01.png">rolled-ink01.png</a>, <a href="assets/Texturas/rolled-ink02.png">rolled-ink02.png</a></li></ul>
+<p>Componentes: <code>components/</code> (cada um com a sua página em <code>previews/</code>, mostradas abaixo).</p>
+</section>
+<!--/TOKENS-->
+<section><h2>COVER</h2><iframe src="previews/Cover.html" style="height:308px" loading="lazy"></iframe></section>
+<section><h2>LOGO</h2><iframe src="previews/Logo.html" style="height:320px" loading="lazy"></iframe></section>
+<section><h2>FORMA</h2><iframe src="previews/Forma.html" style="height:220px" loading="lazy"></iframe></section>
+<section><h2>ORNAMENTO</h2><iframe src="previews/Ornamento.html" style="height:140px" loading="lazy"></iframe></section>
+<section><h2>FAIXA</h2><iframe src="previews/Faixa.html" style="height:170px" loading="lazy"></iframe></section>
+<section><h2>PADRAO</h2><iframe src="previews/Padrao.html" style="height:300px" loading="lazy"></iframe></section>
+<section><h2>TEXTURA</h2><iframe src="previews/Textura.html" style="height:240px" loading="lazy"></iframe></section>
+<section><h2>DATA</h2><iframe src="previews/Data.html" style="height:220px" loading="lazy"></iframe></section>
+<section><h2>FAIXADATA</h2><iframe src="previews/FaixaData.html" style="height:170px" loading="lazy"></iframe></section>
+<section><h2>TEXTOSOMBRA</h2><iframe src="previews/TextoSombra.html" style="height:380px" loading="lazy"></iframe></section>
+<section><h2>KEYVISUAL</h2><iframe src="previews/KeyVisual.html" style="height:580px" loading="lazy"></iframe></section>
+<section><h2>CARTAZ</h2><iframe src="previews/Cartaz.html" style="height:540px" loading="lazy"></iframe></section>
+<section><h2>POSTFRASE</h2><iframe src="previews/PostFrase.html" style="height:460px" loading="lazy"></iframe></section>
+<section><h2>POSTLINEUP</h2><iframe src="previews/PostLineup.html" style="height:460px" loading="lazy"></iframe></section>
+<section><h2>POSTATRACAO</h2><iframe src="previews/PostAtracao.html" style="height:460px" loading="lazy"></iframe></section>
+<section><h2>CAPAPERFIL</h2><iframe src="previews/CapaPerfil.html" style="height:440px" loading="lazy"></iframe></section>
+<section><h2>CREDENCIAL</h2><iframe src="previews/Credencial.html" style="height:480px" loading="lazy"></iframe></section>
+<section><h2>BOTTON</h2><iframe src="previews/Botton.html" style="height:240px" loading="lazy"></iframe></section>
+</body></html>

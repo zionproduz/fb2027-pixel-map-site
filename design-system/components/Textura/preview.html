@@ -1,0 +1,9 @@
+<!-- @dsCard group="Elementos" height=220 subtitle="Texturas em multiplicar sobre campo de cor" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0}.g{display:grid;grid-template-columns:repeat(4,1fr);height:220px}.g>div{position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:10px;font:800 14px/1 var(--font-burn);letter-spacing:.3em}</style></head><body><div id="root"></div>
+<script>
+var F=window.FestivalDoBrasil,h=React.createElement;
+var t=[['GRIT','../../assets/Texturas/grit01.png','amarelo',.6],['HALFTONE','../../assets/Texturas/halftone01.png','azul',.5],['ROLLED INK','../../assets/Texturas/rolled-ink01.png','verde',.45],['DIRT','../../assets/Texturas/dirt01.png','laranja',.6]];
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'g'},t.map(function(x){
+ return h('div',{key:x[0],style:{background:'var(--'+x[2]+')',color:'var(--preto)'}},h(F.Textura,{src:x[1],intensidade:x[3]}),h('span',{style:{position:'relative'}},x[0]));})));
+</script></body></html>

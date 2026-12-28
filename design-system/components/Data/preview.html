@@ -1,0 +1,12 @@
+<!-- @dsCard group="Tipografia aplicada" height=200 subtitle="05 JAN 2027 — empilhada (key visual) e em linha (cartaz)" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0}.g{display:grid;grid-template-columns:repeat(4,1fr) 2.2fr;height:200px}.g>div{display:flex;align-items:center;justify-content:center}</style></head><body><div id="root"></div>
+<script>
+var F=window.FestivalDoBrasil,h=React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'g'},
+ h('div',{style:{background:'var(--azul)'}},h(F.Data,{cor:'ciano',tamanho:30})),
+ h('div',{style:{background:'var(--azul)'}},h(F.Data,{cor:'amarelo',tamanho:30})),
+ h('div',{style:{background:'var(--amarelo)'}},h(F.Data,{cor:'roxo',tamanho:30})),
+ h('div',{style:{background:'var(--roxo)'}},h(F.Data,{cor:'amarelo',tamanho:30})),
+ h('div',{style:{background:'var(--laranja)'}},h(F.Data,{layout:'linha',cor:'azul',corSeparador:'vermelho',tamanho:24}))));
+</script></body></html>

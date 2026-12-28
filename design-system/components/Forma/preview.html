@@ -1,0 +1,12 @@
+<!-- @dsCard group="Elementos" height=200 subtitle="Os seis elementos de composição do manual" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+body{margin:0}.r{display:flex;align-items:center;justify-content:space-around;height:100px;padding:0 16px}
+</style></head><body><div id="root"></div>
+<script>
+var F=window.FestivalDoBrasil,h=React.createElement;
+var cores=['amarelo','ciano','vermelho','verde','laranja','azul'];
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',null,
+ h('div',{className:'r',style:{background:'var(--roxo)'}},F.FORMAS.map(function(n){return h(F.Forma,{key:n,nome:n,largura:n==='losango-bandeira'?110:64});})),
+ h('div',{className:'r',style:{background:'var(--branco)'}},F.FORMAS.map(function(n,i){return h(F.Forma,{key:n,nome:n,cor:cores[i],largura:n==='losango-bandeira'?110:64});}))));
+</script></body></html>

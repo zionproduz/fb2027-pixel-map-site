@@ -1,0 +1,15 @@
+<!-- @dsCard group="Peças" height=520 subtitle="Cartaz de frase 1080×1440 com moldura de bandeiras" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0}.g{display:flex;gap:12px;justify-content:center;padding:6px;background:var(--branco)}</style></head><body><div id="root"></div>
+<script>
+var F=window.FestivalDoBrasil,h=React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'g'},
+ h(F.Cartaz,{largura:380,fundo:'laranja',corLogo:'branco',sombraLogo:'azul',linhas:[
+   {texto:'AQUI É',familia:'relaxe',tamanho:250,cor:'verde-bandeira',sombra:'amarelo'},
+   {texto:'BRASIL',familia:'relaxe',tamanho:260,cor:'azul-claro',sombra:'amarelo'},
+   {texto:'COM S',familia:'relaxe',tamanho:250,cor:'verde-bandeira',sombra:'amarelo'}]}),
+ h(F.Cartaz,{largura:380,fundo:'amarelo',corLogo:'branco',sombraLogo:'azul',corData:'azul',corSeparadorData:'vermelho',linhas:[
+   {texto:'BRASIL',familia:'burn',tamanho:300,cor:'vermelho',sombra:'azul'},
+   {texto:'SEGUE',familia:'chunk',tamanho:190,cor:'verde-bandeira',sombra:'azul'},
+   {texto:'EM FRENTE',familia:'burn',tamanho:240,cor:'azul',sombra:'vermelho'}]})));
+</script></body></html>

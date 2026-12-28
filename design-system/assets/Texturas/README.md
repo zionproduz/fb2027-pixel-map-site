@@ -1,0 +1,1 @@
+Texturas do manual (`Manual de idv_Folder/Links`), reduzidas a 2400px (ink tex a 1400px). Preto sobre transparente. Aplique em multiplicar sobre a peça com o componente `Textura`. Os originais em 5000×3500 estão na pasta do manual.
